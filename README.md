@@ -41,7 +41,7 @@ A real-time AI Security Dashboard with:
 ### Backend Setup
 
 ```powershell
-cd Day1-Backend
+cd Day2-Backend
 
 # Activate Python virtual environment
 venv\Scripts\activate
@@ -58,7 +58,7 @@ Backend will be running at: **http://localhost:5000**
 ### Frontend Setup
 
 ```powershell
-cd Day1-Frontend
+cd Day2-Frontend
 
 # Install dependencies (if not already done)
 npm install
@@ -204,7 +204,7 @@ FLASK_ENV=development
 VITE_API_URL=http://localhost:5000
 ```
 
-## Next Steps (Day 2+)
+## Next Steps (Day 3)
 
 - [ ] Add authentication (JWT)
 - [ ] Database integration (PostgreSQL)
@@ -215,7 +215,7 @@ VITE_API_URL=http://localhost:5000
 - [ ] Deployment to cloud
 
 ## Project Completed ✅
-**Status**: Day 1 Complete - Backend API + ML Model + React Dashboard
+**Status**: Day 2 Complete - Backend API + ML Model + React Dashboard
 
 **Total Time**: ~6 hours (Phase 1 + Phase 2 + Phase 3)
 
